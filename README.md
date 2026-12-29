@@ -1,17 +1,21 @@
-# B0001 · T-Shirt Cannon
+# B0001 T-Shirt Cannon
 
-A pneumatic T-shirt launcher on a powered turret. The archive is a **design lineage**, not
-a single model — the body went MkII → MkIII → MkIV (with two collaborator revisions and a
-dedicated board-breakdown / cut-analysis model for sheet-goods nesting), and the turret ran
-MkIII → MkVI with six backup saves of the final revision.
+SketchUp models for a pneumatic T-shirt launcher mounted on a four-wheel base.
 
-- `Body/` — 9 body revisions incl. electronics-enclosure cut analysis
-- `Turret/` — 12 turret revisions, plus `_SIM` variants for motion simulation
-- `Parts/` — sourced-component models: pneumatic cylinder, solenoid, valve, barrel coupler, battery, 10 A gearmotor, Century MM-44CS motors
+The latest turret (Mk VI) uses 3 inch cartridges, a pneumatic cylinder, a solenoid valve, and a belt-driven pitch axis with a gearmotor and encoder.
 
-<sub>SketchUp · files span Nov 2019 – Mar 2025</sub>
+## Files
+
+| Path | Contents |
+|---|---|
+| `Body/` | Wheeled base, Mk II to Mk IV, plus panel and cut layouts |
+| `Turret/` | Barrel, cartridge and mount, Mk III to Mk VI |
+| `Turret/*_SIM.skp` | Versions set up for motion simulation |
+| `Turret/*_BU1.skp` to `*_BU6.skp` | Backups of Mk VI |
+| `Parts/` | Sourced part models used in the assemblies |
+
+The models are stored in Git LFS.
 
 ## License
 
-GPL-3.0. See [LICENSE](LICENSE). The models in `Parts/` are sourced component
-models, belong to their makers and are not covered by it.
+GPL-3.0. See [LICENSE](LICENSE). This does not cover the models in `Parts/`, which belong to their manufacturers or original authors.
